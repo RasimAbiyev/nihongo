@@ -123,3 +123,10 @@ def test_jmdict_parse():
 def test_katakana_romanize():
     assert kana.romanize("ビール") == "biiru"
     assert kana.romanize("テレビ") == "terebi"
+
+
+def test_lessons_have_titles():
+    ids = content.lesson_ids()
+    assert len(ids) == len(set(ids))
+    for i in ids:
+        assert content.lesson_text(i).startswith("# "), i
