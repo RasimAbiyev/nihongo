@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nihongo-cli"
+version = "0.1.0"
+description = "Free offline Japanese course in your terminal: kana, kanji, vocabulary, grammar"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = ["rich>=13", "pyyaml>=6"]
+
+[project.scripts]
+nihongo = "nihongo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nihongo*"]
+
+[tool.setuptools.package-data]
+nihongo = ["data/*.yaml", "data/*.md", "data/lessons/*.md"]

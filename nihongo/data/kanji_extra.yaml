@@ -1,0 +1,1203 @@
+# Generated from KANJIDIC2 (c) EDRDG, CC BY-SA 4.0
+# https://www.edrdg.org/edrdg/licence.html
+- char: 一
+  meaning: one
+  onyomi: イチ, イツ
+  kunyomi: ひと, ひと(つ)
+  grade: 1
+- char: 九
+  meaning: nine
+  onyomi: キュウ, ク
+  kunyomi: ここの, ここの(つ)
+  grade: 1
+- char: 七
+  meaning: seven
+  onyomi: シチ
+  kunyomi: なな, なな(つ), なの
+  grade: 1
+- char: 十
+  meaning: ten
+  onyomi: ジュウ, ジッ, ジュッ
+  kunyomi: とお, と, そ
+  grade: 1
+- char: 人
+  meaning: person
+  onyomi: ジン, ニン
+  kunyomi: ひと, り, と
+  grade: 1
+- char: 二
+  meaning: two
+  onyomi: ニ, ジ
+  kunyomi: ふた, ふた(つ), ふたたび
+  grade: 1
+- char: 入
+  meaning: enter / insert
+  onyomi: ニュウ, ジュ
+  kunyomi: い(る・り・れる・れ), はい(る)
+  grade: 1
+- char: 八
+  meaning: eight
+  onyomi: ハチ, ハツ
+  kunyomi: や, や(つ), やっ(つ), よう
+  grade: 1
+- char: 力
+  meaning: power / strength / strong
+  onyomi: リョク, リキ, リイ
+  kunyomi: ちから
+  grade: 1
+- char: 下
+  meaning: below / down / descend
+  onyomi: カ, ゲ
+  kunyomi: した, しも, もと, さ(げる・がる), くだ(る・り・す・さる), お(ろす・りる)
+  grade: 1
+- char: 口
+  meaning: mouth
+  onyomi: コウ, ク
+  kunyomi: くち
+  grade: 1
+- char: 三
+  meaning: three
+  onyomi: サン, ゾウ
+  kunyomi: み, み(つ), みっ(つ)
+  grade: 1
+- char: 山
+  meaning: mountain
+  onyomi: サン, セン
+  kunyomi: やま
+  grade: 1
+- char: 子
+  meaning: child
+  onyomi: シ, ス, ツ
+  kunyomi: こ, ね
+  grade: 1
+- char: 女
+  meaning: woman / female
+  onyomi: ジョ, ニョ, ニョウ
+  kunyomi: おんな, め
+  grade: 1
+- char: 小
+  meaning: little / small
+  onyomi: ショウ
+  kunyomi: ちい(さい), こ, お, さ
+  grade: 1
+- char: 上
+  meaning: above / up
+  onyomi: ジョウ, ショウ, シャン
+  kunyomi: うえ, うわ, かみ, あ(げる・がる・がり), のぼ(る・り・せる・す), たてまつ(る)
+  grade: 1
+- char: 千
+  meaning: thousand
+  onyomi: セン
+  kunyomi: ち
+  grade: 1
+- char: 川
+  meaning: stream / river
+  onyomi: セン
+  kunyomi: かわ
+  grade: 1
+- char: 大
+  meaning: large / big
+  onyomi: ダイ, タイ
+  kunyomi: おお, おお(きい・いに)
+  grade: 1
+- char: 土
+  meaning: soil / earth / ground
+  onyomi: ド, ト
+  kunyomi: つち
+  grade: 1
+- char: 夕
+  meaning: evening
+  onyomi: セキ
+  kunyomi: ゆう
+  grade: 1
+- char: 円
+  meaning: circle / yen / round
+  onyomi: エン
+  kunyomi: まる, まる(い), まど, まど(か), まろ(やか)
+  grade: 1
+- char: 王
+  meaning: king / rule / magnate
+  onyomi: オウ, ノウ
+  kunyomi: ''
+  grade: 1
+- char: 火
+  meaning: fire
+  onyomi: カ
+  kunyomi: ひ, び, ほ
+  grade: 1
+- char: 月
+  meaning: month / moon
+  onyomi: ゲツ, ガツ
+  kunyomi: つき
+  grade: 1
+- char: 犬
+  meaning: dog
+  onyomi: ケン
+  kunyomi: いぬ
+  grade: 1
+- char: 五
+  meaning: five
+  onyomi: ゴ
+  kunyomi: いつ, いつ(つ)
+  grade: 1
+- char: 手
+  meaning: hand
+  onyomi: シュ, ズ
+  kunyomi: て, た
+  grade: 1
+- char: 水
+  meaning: water
+  onyomi: スイ
+  kunyomi: みず
+  grade: 1
+- char: 中
+  meaning: in / inside / middle
+  onyomi: チュウ
+  kunyomi: なか, うち, あた(る)
+  grade: 1
+- char: 天
+  meaning: heavens / sky / imperial
+  onyomi: テン
+  kunyomi: あまつ, あめ, あま
+  grade: 1
+- char: 日
+  meaning: day / sun / Japan
+  onyomi: ニチ, ジツ
+  kunyomi: ひ, び, か
+  grade: 1
+- char: 文
+  meaning: sentence / literature / style
+  onyomi: ブン, モン
+  kunyomi: ふみ, あや
+  grade: 1
+- char: 木
+  meaning: tree / wood
+  onyomi: ボク, モク
+  kunyomi: き, こ
+  grade: 1
+- char: 六
+  meaning: six
+  onyomi: ロク, リク
+  kunyomi: む, む(つ), むっ(つ), むい
+  grade: 1
+- char: 右
+  meaning: right
+  onyomi: ウ, ユウ
+  kunyomi: みぎ
+  grade: 1
+- char: 玉
+  meaning: jewel / ball
+  onyomi: ギョク
+  kunyomi: たま, だま
+  grade: 1
+- char: 左
+  meaning: left
+  onyomi: サ, シャ
+  kunyomi: ひだり
+  grade: 1
+- char: 四
+  meaning: four
+  onyomi: シ
+  kunyomi: よ, よ(つ), よっ(つ), よん
+  grade: 1
+- char: 出
+  meaning: exit / leave / go out
+  onyomi: シュツ, スイ
+  kunyomi: で, で(る), だ(す), い(でる・だす)
+  grade: 1
+- char: 正
+  meaning: correct / justice / righteous
+  onyomi: セイ, ショウ
+  kunyomi: ただ(しい・す), まさ, まさ(に)
+  grade: 1
+- char: 生
+  meaning: life / genuine / birth
+  onyomi: セイ, ショウ
+  kunyomi: い(きる・かす・ける), う, う(まれる・まれ・む), うま(れる), うまれ, お(う), は(える・やす), き, なま, な(る・す),
+    む(す)
+  grade: 1
+- char: 石
+  meaning: stone
+  onyomi: セキ, シャク, コク
+  kunyomi: いし
+  grade: 1
+- char: 田
+  meaning: rice field / rice paddy
+  onyomi: デン
+  kunyomi: た
+  grade: 1
+- char: 白
+  meaning: white
+  onyomi: ハク, ビャク
+  kunyomi: しろ, しろ(い), しら
+  grade: 1
+- char: 本
+  meaning: book / present / main
+  onyomi: ホン
+  kunyomi: もと
+  grade: 1
+- char: 目
+  meaning: eye / class / look
+  onyomi: モク, ボク
+  kunyomi: め, ま
+  grade: 1
+- char: 立
+  meaning: stand up / rise / set up
+  onyomi: リツ, リュウ, リットル
+  kunyomi: た(つ・ち・てる・て), たて, だ(て・てる)
+  grade: 1
+- char: 気
+  meaning: spirit / mind / air
+  onyomi: キ, ケ
+  kunyomi: いき, き
+  grade: 1
+- char: 休
+  meaning: rest / day off / retire
+  onyomi: キュウ
+  kunyomi: やす(む・まる・める)
+  grade: 1
+- char: 糸
+  meaning: thread
+  onyomi: シ
+  kunyomi: いと
+  grade: 1
+- char: 字
+  meaning: character / letter / word
+  onyomi: ジ
+  kunyomi: あざ, あざな, な
+  grade: 1
+- char: 耳
+  meaning: ear
+  onyomi: ジ
+  kunyomi: みみ
+  grade: 1
+- char: 先
+  meaning: before / ahead / previous
+  onyomi: セン
+  kunyomi: さき, ま(ず)
+  grade: 1
+- char: 早
+  meaning: early / fast
+  onyomi: ソウ, サッ
+  kunyomi: はや, はや(い・まる・める), さ
+  grade: 1
+- char: 竹
+  meaning: bamboo
+  onyomi: チク
+  kunyomi: たけ
+  grade: 1
+- char: 虫
+  meaning: insect / bug / temper
+  onyomi: チュウ, キ
+  kunyomi: むし
+  grade: 1
+- char: 年
+  meaning: year / counter for years
+  onyomi: ネン
+  kunyomi: とし
+  grade: 1
+- char: 百
+  meaning: hundred
+  onyomi: ヒャク, ビャク
+  kunyomi: もも
+  grade: 1
+- char: 名
+  meaning: name / noted / distinguished
+  onyomi: メイ, ミョウ
+  kunyomi: な
+  grade: 1
+- char: 花
+  meaning: flower
+  onyomi: カ, ケ
+  kunyomi: はな
+  grade: 1
+- char: 貝
+  meaning: shellfish
+  onyomi: バイ
+  kunyomi: かい
+  grade: 1
+- char: 見
+  meaning: see / hopes / chances
+  onyomi: ケン
+  kunyomi: み(る・える・せる)
+  grade: 1
+- char: 車
+  meaning: car
+  onyomi: シャ
+  kunyomi: くるま
+  grade: 1
+- char: 赤
+  meaning: red
+  onyomi: セキ, シャク
+  kunyomi: あか, あか(い・らむ・らめる)
+  grade: 1
+- char: 足
+  meaning: leg / foot / be sufficient
+  onyomi: ソク
+  kunyomi: あし, た(りる・る・す)
+  grade: 1
+- char: 村
+  meaning: village / town
+  onyomi: ソン
+  kunyomi: むら
+  grade: 1
+- char: 男
+  meaning: male
+  onyomi: ダン, ナン
+  kunyomi: おとこ, お
+  grade: 1
+- char: 町
+  meaning: town / village / block
+  onyomi: チョウ
+  kunyomi: まち
+  grade: 1
+- char: 雨
+  meaning: rain
+  onyomi: ウ
+  kunyomi: あめ, あま, さめ
+  grade: 1
+- char: 学
+  meaning: study / learning / science
+  onyomi: ガク
+  kunyomi: まな(ぶ)
+  grade: 1
+- char: 金
+  meaning: gold
+  onyomi: キン, コン, ゴン
+  kunyomi: かね, かな, がね
+  grade: 1
+- char: 空
+  meaning: empty / sky / void
+  onyomi: クウ
+  kunyomi: そら, あ(く・き・ける), から, す(く・かす), むな(しい)
+  grade: 1
+- char: 青
+  meaning: blue / green
+  onyomi: セイ, ショウ
+  kunyomi: あお, あお(い)
+  grade: 1
+- char: 林
+  meaning: grove / forest
+  onyomi: リン
+  kunyomi: はやし
+  grade: 1
+- char: 音
+  meaning: sound / noise
+  onyomi: オン, イン, ノン
+  kunyomi: おと, ね
+  grade: 1
+- char: 草
+  meaning: grass / weeds / herbs
+  onyomi: ソウ
+  kunyomi: くさ, ぐさ
+  grade: 1
+- char: 校
+  meaning: exam / school / printing
+  onyomi: コウ, キョウ
+  kunyomi: ''
+  grade: 1
+- char: 森
+  meaning: forest / woods
+  onyomi: シン
+  kunyomi: もり
+  grade: 1
+- char: 刀
+  meaning: sword / saber / knife
+  onyomi: トウ
+  kunyomi: かたな, そり
+  grade: 2
+- char: 丸
+  meaning: round / full (month) / perfection
+  onyomi: ガン
+  kunyomi: まる, まる(める・い)
+  grade: 2
+- char: 弓
+  meaning: bow / bow (archery, violin)
+  onyomi: キュウ
+  kunyomi: ゆみ
+  grade: 2
+- char: 工
+  meaning: craft / construction
+  onyomi: コウ, ク, グ
+  kunyomi: ''
+  grade: 2
+- char: 才
+  meaning: genius / years old / cubic shaku
+  onyomi: サイ
+  kunyomi: ''
+  grade: 2
+- char: 万
+  meaning: ten thousand
+  onyomi: マン, バン
+  kunyomi: よろず
+  grade: 2
+- char: 引
+  meaning: pull / tug / jerk
+  onyomi: イン
+  kunyomi: ひ(く・ける)
+  grade: 2
+- char: 牛
+  meaning: cow
+  onyomi: ギュウ
+  kunyomi: うし
+  grade: 2
+- char: 元
+  meaning: beginning / former time / origin
+  onyomi: ゲン, ガン
+  kunyomi: もと
+  grade: 2
+- char: 戸
+  meaning: door / counter for houses
+  onyomi: コ
+  kunyomi: と
+  grade: 2
+- char: 午
+  meaning: noon
+  onyomi: ゴ
+  kunyomi: うま
+  grade: 2
+- char: 公
+  meaning: public / prince / official
+  onyomi: コウ, ク
+  kunyomi: おおやけ
+  grade: 2
+- char: 今
+  meaning: now
+  onyomi: コン, キン
+  kunyomi: いま
+  grade: 2
+- char: 止
+  meaning: stop / halt
+  onyomi: シ
+  kunyomi: と(まる・める), ど(まり・め), とど(める・め・まる), や(める・む), よ(す), さ(す・し)
+  grade: 2
+- char: 少
+  meaning: few / little
+  onyomi: ショウ
+  kunyomi: すく(ない), すこ(し)
+  grade: 2
+- char: 心
+  meaning: heart / mind / spirit
+  onyomi: シン
+  kunyomi: こころ, ごころ
+  grade: 2
+- char: 切
+  meaning: cut / cutoff / be sharp
+  onyomi: セツ, サイ
+  kunyomi: き(る・り・れる・れ), ぎ(り・れ)
+  grade: 2
+- char: 太
+  meaning: plump / thick / big around
+  onyomi: タイ, タ
+  kunyomi: ふと(い・る)
+  grade: 2
+- char: 内
+  meaning: inside / within / between
+  onyomi: ナイ, ダイ
+  kunyomi: うち
+  grade: 2
+- char: 父
+  meaning: father
+  onyomi: フ
+  kunyomi: ちち
+  grade: 2
+- char: 分
+  meaning: part / minute of time / segment
+  onyomi: ブン, フン, ブ
+  kunyomi: わ(ける・け・かれる・かる・かつ)
+  grade: 2
+- char: 方
+  meaning: direction / person / alternative
+  onyomi: ホウ
+  kunyomi: かた, がた
+  grade: 2
+- char: 毛
+  meaning: fur / hair / feather
+  onyomi: モウ
+  kunyomi: け
+  grade: 2
+- char: 友
+  meaning: friend
+  onyomi: ユウ
+  kunyomi: とも
+  grade: 2
+- char: 外
+  meaning: outside
+  onyomi: ガイ, ゲ
+  kunyomi: そと, ほか, はず(す・れる), と
+  grade: 2
+- char: 兄
+  meaning: elder brother / big brother
+  onyomi: ケイ, キョウ
+  kunyomi: あに
+  grade: 2
+- char: 古
+  meaning: old
+  onyomi: コ
+  kunyomi: ふる, ふる(い・す)
+  grade: 2
+- char: 広
+  meaning: wide / broad / spacious
+  onyomi: コウ
+  kunyomi: ひろ(い・まる・める・がる・げる)
+  grade: 2
+- char: 市
+  meaning: market / city / town
+  onyomi: シ
+  kunyomi: いち
+  grade: 2
+- char: 台
+  meaning: pedestal / a stand / counter for machines and vehicles
+  onyomi: ダイ, タイ
+  kunyomi: うてな, われ, つかさ
+  grade: 2
+- char: 冬
+  meaning: winter
+  onyomi: トウ
+  kunyomi: ふゆ
+  grade: 2
+- char: 半
+  meaning: half / middle / odd number
+  onyomi: ハン
+  kunyomi: なか(ば)
+  grade: 2
+- char: 母
+  meaning: mother
+  onyomi: ボ
+  kunyomi: はは, も
+  grade: 2
+- char: 北
+  meaning: north
+  onyomi: ホク
+  kunyomi: きた
+  grade: 2
+- char: 矢
+  meaning: dart / arrow
+  onyomi: シ
+  kunyomi: や
+  grade: 2
+- char: 用
+  meaning: utilize / business / service
+  onyomi: ヨウ
+  kunyomi: もち(いる)
+  grade: 2
+- char: 羽
+  meaning: feathers / counter for birds, rabbits
+  onyomi: ウ
+  kunyomi: は, わ, はね
+  grade: 2
+- char: 会
+  meaning: meeting / meet / party
+  onyomi: カイ, エ
+  kunyomi: あ(う・わせる), あつ(まる)
+  grade: 2
+- char: 回
+  meaning: -times / round / game
+  onyomi: カイ, エ
+  kunyomi: まわ(る・り・す・し), もとお(る), か(える)
+  grade: 2
+- char: 交
+  meaning: mingle / mixing / association
+  onyomi: コウ
+  kunyomi: まじ(わる・える・る), ま(じる・ざる・ぜる), か(う・わす), かわ(す), こもごも
+  grade: 2
+- char: 光
+  meaning: ray / light
+  onyomi: コウ
+  kunyomi: ひか(る), ひかり
+  grade: 2
+- char: 考
+  meaning: consider / think over
+  onyomi: コウ
+  kunyomi: かんが(える・え)
+  grade: 2
+- char: 行
+  meaning: going / journey / carry out
+  onyomi: コウ, ギョウ, アン
+  kunyomi: い(く・き), ゆ(く・き), ゆき, いき, おこな(う), おこ(なう)
+  grade: 2
+- char: 合
+  meaning: fit / suit / join
+  onyomi: ゴウ, ガッ, カッ
+  kunyomi: あ(う・い・わす・わせる), あい
+  grade: 2
+- char: 寺
+  meaning: Buddhist temple
+  onyomi: ジ
+  kunyomi: てら
+  grade: 2
+- char: 自
+  meaning: oneself
+  onyomi: ジ, シ
+  kunyomi: みずか(ら), おの(ずから・ずと)
+  grade: 2
+- char: 色
+  meaning: color
+  onyomi: ショク, シキ
+  kunyomi: いろ
+  grade: 2
+- char: 西
+  meaning: west / Spain
+  onyomi: セイ, サイ, ス
+  kunyomi: にし
+  grade: 2
+- char: 多
+  meaning: many / frequent / much
+  onyomi: タ
+  kunyomi: おお(い), まさ(に・る)
+  grade: 2
+- char: 地
+  meaning: ground / earth
+  onyomi: チ, ジ
+  kunyomi: ''
+  grade: 2
+- char: 池
+  meaning: pond / cistern / pool
+  onyomi: チ
+  kunyomi: いけ
+  grade: 2
+- char: 当
+  meaning: hit / right / appropriate
+  onyomi: トウ
+  kunyomi: あ(たる・たり・てる・て), まさ(に・にべし)
+  grade: 2
+- char: 同
+  meaning: same / agree / equal
+  onyomi: ドウ
+  kunyomi: おな(じ)
+  grade: 2
+- char: 肉
+  meaning: meat
+  onyomi: ニク
+  kunyomi: しし
+  grade: 2
+- char: 米
+  meaning: rice / USA / metre
+  onyomi: ベイ, マイ, メエトル
+  kunyomi: こめ, よね
+  grade: 2
+- char: 毎
+  meaning: every
+  onyomi: マイ
+  kunyomi: ごと, ごと(に)
+  grade: 2
+- char: 何
+  meaning: what
+  onyomi: カ
+  kunyomi: なに, なん
+  grade: 2
+- char: 角
+  meaning: angle / corner / square
+  onyomi: カク
+  kunyomi: かど, つの
+  grade: 2
+- char: 汽
+  meaning: vapor / steam
+  onyomi: キ
+  kunyomi: ''
+  grade: 2
+- char: 近
+  meaning: near / early / akin
+  onyomi: キン, コン
+  kunyomi: ちか(い)
+  grade: 2
+- char: 形
+  meaning: shape / form / style
+  onyomi: ケイ, ギョウ
+  kunyomi: かた, がた, かたち, なり
+  grade: 2
+- char: 言
+  meaning: say / word
+  onyomi: ゲン, ゴン
+  kunyomi: い(う), こと
+  grade: 2
+- char: 作
+  meaning: make / production / prepare
+  onyomi: サク, サ
+  kunyomi: つく(る・り), づく(り)
+  grade: 2
+- char: 社
+  meaning: company / firm / office
+  onyomi: シャ
+  kunyomi: やしろ
+  grade: 2
+- char: 図
+  meaning: map / drawing / plan
+  onyomi: ズ, ト
+  kunyomi: え, はか(る)
+  grade: 2
+- char: 声
+  meaning: voice
+  onyomi: セイ, ショウ
+  kunyomi: こえ, こわ
+  grade: 2
+- char: 走
+  meaning: run
+  onyomi: ソウ
+  kunyomi: はし(る)
+  grade: 2
+- char: 体
+  meaning: body / substance / object
+  onyomi: タイ, テイ
+  kunyomi: からだ, かたち
+  grade: 2
+- char: 谷
+  meaning: valley
+  onyomi: コク
+  kunyomi: たに, きわ(まる)
+  grade: 2
+- char: 弟
+  meaning: younger brother / faithful service to elders
+  onyomi: テイ, ダイ, デ
+  kunyomi: おとうと
+  grade: 2
+- char: 売
+  meaning: sell
+  onyomi: バイ
+  kunyomi: う(る・れる)
+  grade: 2
+- char: 麦
+  meaning: barley / wheat
+  onyomi: バク
+  kunyomi: むぎ
+  grade: 2
+- char: 来
+  meaning: come / due / next
+  onyomi: ライ, タイ
+  kunyomi: く(る), きた(る・す), き, き(たす・たる), こ
+  grade: 2
+- char: 里
+  meaning: ri / village / parent's home
+  onyomi: リ
+  kunyomi: さと
+  grade: 2
+- char: 画
+  meaning: brush-stroke / picture
+  onyomi: ガ, カク, エ, カイ
+  kunyomi: えが(く), かく(する), かぎ(る), はかりごと, はか(る)
+  grade: 2
+- char: 岩
+  meaning: boulder / rock / cliff
+  onyomi: ガン
+  kunyomi: いわ
+  grade: 2
+- char: 京
+  meaning: capital
+  onyomi: キョウ, ケイ, キン
+  kunyomi: みやこ
+  grade: 2
+- char: 国
+  meaning: country
+  onyomi: コク
+  kunyomi: くに
+  grade: 2
+- char: 姉
+  meaning: elder sister
+  onyomi: シ
+  kunyomi: あね, はは
+  grade: 2
+- char: 知
+  meaning: know / wisdom
+  onyomi: チ
+  kunyomi: し(る・らせる)
+  grade: 2
+- char: 長
+  meaning: long / leader / superior
+  onyomi: チョウ
+  kunyomi: なが(い), おさ
+  grade: 2
+- char: 直
+  meaning: straightaway / honesty / frankness
+  onyomi: チョク, ジキ, ジカ
+  kunyomi: ただ(ちに), なお(す・る・き), す(ぐ)
+  grade: 2
+- char: 店
+  meaning: store / shop
+  onyomi: テン
+  kunyomi: みせ, たな
+  grade: 2
+- char: 東
+  meaning: east
+  onyomi: トウ
+  kunyomi: ひがし
+  grade: 2
+- char: 歩
+  meaning: walk / counter for steps
+  onyomi: ホ, ブ, フ
+  kunyomi: ある(く), あゆ(む)
+  grade: 2
+- char: 妹
+  meaning: younger sister
+  onyomi: マイ
+  kunyomi: いもうと
+  grade: 2
+- char: 明
+  meaning: bright / light
+  onyomi: メイ, ミョウ, ミン
+  kunyomi: あ(かり・ける・け・く・くる・かす), あか(るい・るむ・らむ), あき(らか)
+  grade: 2
+- char: 門
+  meaning: gate / counter for cannons
+  onyomi: モン
+  kunyomi: かど, と
+  grade: 2
+- char: 夜
+  meaning: night / evening
+  onyomi: ヤ
+  kunyomi: よ, よる
+  grade: 2
+- char: 科
+  meaning: department / course / section
+  onyomi: カ
+  kunyomi: ''
+  grade: 2
+- char: 海
+  meaning: sea / ocean
+  onyomi: カイ
+  kunyomi: うみ
+  grade: 2
+- char: 活
+  meaning: lively / resuscitation / being helped
+  onyomi: カツ
+  kunyomi: い(きる・かす・ける)
+  grade: 2
+- char: 計
+  meaning: plot / plan / scheme
+  onyomi: ケイ
+  kunyomi: はか(る・らう)
+  grade: 2
+- char: 後
+  meaning: behind / back / later
+  onyomi: ゴ, コウ
+  kunyomi: のち, うし(ろ), うしろ, あと, おく(れる)
+  grade: 2
+- char: 思
+  meaning: think
+  onyomi: シ
+  kunyomi: おも(う), おもえら(く), おぼ(す)
+  grade: 2
+- char: 室
+  meaning: room / apartment / chamber
+  onyomi: シツ
+  kunyomi: むろ
+  grade: 2
+- char: 首
+  meaning: neck / counter for songs and poems
+  onyomi: シュ
+  kunyomi: くび
+  grade: 2
+- char: 秋
+  meaning: autumn
+  onyomi: シュウ
+  kunyomi: あき, とき
+  grade: 2
+- char: 春
+  meaning: springtime / spring (season)
+  onyomi: シュン
+  kunyomi: はる
+  grade: 2
+- char: 食
+  meaning: eat / food
+  onyomi: ショク, ジキ
+  kunyomi: く(う・らう), た(べる), は(む)
+  grade: 2
+- char: 星
+  meaning: star / spot / dot
+  onyomi: セイ, ショウ
+  kunyomi: ほし, ぼし
+  grade: 2
+- char: 前
+  meaning: in front / before
+  onyomi: ゼン
+  kunyomi: まえ
+  grade: 2
+- char: 茶
+  meaning: tea
+  onyomi: チャ, サ
+  kunyomi: ''
+  grade: 2
+- char: 昼
+  meaning: daytime / noon
+  onyomi: チュウ
+  kunyomi: ひる
+  grade: 2
+- char: 点
+  meaning: spot / point / mark
+  onyomi: テン
+  kunyomi: つ(ける・く), た(てる), さ(す), とぼ(す), とも(す), ぼち
+  grade: 2
+- char: 南
+  meaning: south
+  onyomi: ナン, ナ
+  kunyomi: みなみ
+  grade: 2
+- char: 風
+  meaning: wind / air / style
+  onyomi: フウ, フ
+  kunyomi: かぜ, かざ
+  grade: 2
+- char: 夏
+  meaning: summer
+  onyomi: カ, ガ, ゲ
+  kunyomi: なつ
+  grade: 2
+- char: 家
+  meaning: house / home / family
+  onyomi: カ, ケ
+  kunyomi: いえ, や, うち
+  grade: 2
+- char: 帰
+  meaning: homecoming / arrive at / lead to
+  onyomi: キ
+  kunyomi: かえ(る・す), おく(る), とつ(ぐ)
+  grade: 2
+- char: 記
+  meaning: scribe / account / narrative
+  onyomi: キ
+  kunyomi: しる(す)
+  grade: 2
+- char: 原
+  meaning: meadow / original / primitive
+  onyomi: ゲン
+  kunyomi: はら
+  grade: 2
+- char: 高
+  meaning: tall / high / expensive
+  onyomi: コウ
+  kunyomi: たか, たか(い・まる・める), だか
+  grade: 2
+- char: 紙
+  meaning: paper
+  onyomi: シ
+  kunyomi: かみ
+  grade: 2
+- char: 時
+  meaning: time / hour
+  onyomi: ジ
+  kunyomi: とき, どき
+  grade: 2
+- char: 弱
+  meaning: weak / frail
+  onyomi: ジャク
+  kunyomi: よわ(い・る・まる・める)
+  grade: 2
+- char: 書
+  meaning: write
+  onyomi: ショ
+  kunyomi: か(く), が(き), がき
+  grade: 2
+- char: 通
+  meaning: traffic / pass through / avenue
+  onyomi: ツウ, ツ
+  kunyomi: とお(る・り・す・し), どお(り・し), かよ(う)
+  grade: 2
+- char: 馬
+  meaning: horse
+  onyomi: バ, メ, マ, ボ, モ
+  kunyomi: うま, ま
+  grade: 2
+- char: 黄
+  meaning: yellow
+  onyomi: コウ, オウ
+  kunyomi: き, こ
+  grade: 2
+- char: 魚
+  meaning: fish
+  onyomi: ギョ
+  kunyomi: うお, さかな, ざかな
+  grade: 2
+- char: 強
+  meaning: strong
+  onyomi: キョウ, ゴウ
+  kunyomi: つよ(い・まる・める), し(いる), こわ(い)
+  grade: 2
+- char: 教
+  meaning: teach / faith / doctrine
+  onyomi: キョウ
+  kunyomi: おし(える), おそ(わる)
+  grade: 2
+- char: 黒
+  meaning: black
+  onyomi: コク
+  kunyomi: くろ, くろ(ずむ・い)
+  grade: 2
+- char: 細
+  meaning: dainty / get thin / taper
+  onyomi: サイ
+  kunyomi: ほそ(い・る), こま(か・かい)
+  grade: 2
+- char: 週
+  meaning: week
+  onyomi: シュウ
+  kunyomi: ''
+  grade: 2
+- char: 雪
+  meaning: snow
+  onyomi: セツ
+  kunyomi: ゆき
+  grade: 2
+- char: 船
+  meaning: ship / boat
+  onyomi: セン
+  kunyomi: ふね, ふな
+  grade: 2
+- char: 組
+  meaning: association / braid / plait
+  onyomi: ソ
+  kunyomi: く(む), くみ, ぐみ
+  grade: 2
+- char: 鳥
+  meaning: bird / chicken
+  onyomi: チョウ
+  kunyomi: とり
+  grade: 2
+- char: 野
+  meaning: plains / field / rustic
+  onyomi: ヤ, ショ
+  kunyomi: の
+  grade: 2
+- char: 理
+  meaning: logic / arrangement / reason
+  onyomi: リ
+  kunyomi: ことわり
+  grade: 2
+- char: 雲
+  meaning: cloud
+  onyomi: ウン
+  kunyomi: くも, ぐも
+  grade: 2
+- char: 絵
+  meaning: picture / drawing / painting
+  onyomi: カイ, エ
+  kunyomi: ''
+  grade: 2
+- char: 間
+  meaning: interval / space
+  onyomi: カン, ケン
+  kunyomi: あいだ, ま, あい
+  grade: 2
+- char: 場
+  meaning: location / place
+  onyomi: ジョウ, チョウ
+  kunyomi: ば
+  grade: 2
+- char: 晴
+  meaning: clear up
+  onyomi: セイ
+  kunyomi: は(れる・れ・らす), ば(れ)
+  grade: 2
+- char: 朝
+  meaning: morning / dynasty / regime
+  onyomi: チョウ
+  kunyomi: あさ
+  grade: 2
+- char: 答
+  meaning: solution / answer
+  onyomi: トウ
+  kunyomi: こた(える・え)
+  grade: 2
+- char: 道
+  meaning: road-way / street / district
+  onyomi: ドウ, トウ
+  kunyomi: みち, いう
+  grade: 2
+- char: 買
+  meaning: buy
+  onyomi: バイ
+  kunyomi: か(う)
+  grade: 2
+- char: 番
+  meaning: turn / number in a series
+  onyomi: バン
+  kunyomi: つが(い)
+  grade: 2
+- char: 園
+  meaning: park / garden / yard
+  onyomi: エン
+  kunyomi: その
+  grade: 2
+- char: 遠
+  meaning: distant / far
+  onyomi: エン, オン
+  kunyomi: とお(い)
+  grade: 2
+- char: 楽
+  meaning: music / comfort / ease
+  onyomi: ガク, ラク, ゴウ
+  kunyomi: たの(しい・しむ), この(む)
+  grade: 2
+- char: 新
+  meaning: new
+  onyomi: シン
+  kunyomi: あたら(しい), あら, あら(た), にい
+  grade: 2
+- char: 数
+  meaning: number / strength / fate
+  onyomi: スウ, ス, サク, ソク, シュ
+  kunyomi: かず, かぞ(える), しばしば, せ(める), わずらわ(しい)
+  grade: 2
+- char: 電
+  meaning: electricity
+  onyomi: デン
+  kunyomi: ''
+  grade: 2
+- char: 話
+  meaning: tale / talk
+  onyomi: ワ
+  kunyomi: はな(す), はなし
+  grade: 2
+- char: 歌
+  meaning: song / sing
+  onyomi: カ
+  kunyomi: うた, うた(う)
+  grade: 2
+- char: 語
+  meaning: word / speech / language
+  onyomi: ゴ
+  kunyomi: かた(る・らう)
+  grade: 2
+- char: 算
+  meaning: calculate / divining / number
+  onyomi: サン
+  kunyomi: そろ
+  grade: 2
+- char: 読
+  meaning: read
+  onyomi: ドク, トク, トウ
+  kunyomi: よ(む・み)
+  grade: 2
+- char: 聞
+  meaning: hear / ask / listen
+  onyomi: ブン, モン
+  kunyomi: き(く・こえる)
+  grade: 2
+- char: 鳴
+  meaning: chirp / cry / bark
+  onyomi: メイ
+  kunyomi: な(く・る・らす)
+  grade: 2
+- char: 線
+  meaning: line / track
+  onyomi: セン
+  kunyomi: すじ
+  grade: 2
+- char: 親
+  meaning: parent / intimacy / relative
+  onyomi: シン
+  kunyomi: おや, した(しい・しむ)
+  grade: 2
+- char: 頭
+  meaning: head / counter for large animals
+  onyomi: トウ, ズ, ト
+  kunyomi: あたま, かしら, がしら, かぶり
+  grade: 2
+- char: 顔
+  meaning: face / expression
+  onyomi: ガン
+  kunyomi: かお
+  grade: 2
+- char: 曜
+  meaning: weekday
+  onyomi: ヨウ
+  kunyomi: ''
+  grade: 2

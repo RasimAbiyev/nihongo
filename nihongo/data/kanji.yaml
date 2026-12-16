@@ -1,0 +1,21 @@
+# char, meaning ("/" separated accepted answers), onyomi, kunyomi, example word
+- {char: "日", meaning: "sun / day", onyomi: "ニチ, ジツ", kunyomi: "ひ, か", word: "日本", reading: "にほん", wmeaning: "Japan"}
+- {char: "月", meaning: "moon / month", onyomi: "ゲツ, ガツ", kunyomi: "つき", word: "月曜日", reading: "げつようび", wmeaning: "Monday"}
+- {char: "火", meaning: "fire", onyomi: "カ", kunyomi: "ひ", word: "火曜日", reading: "かようび", wmeaning: "Tuesday"}
+- {char: "水", meaning: "water", onyomi: "スイ", kunyomi: "みず", word: "水", reading: "みず", wmeaning: "water"}
+- {char: "木", meaning: "tree / wood", onyomi: "モク, ボク", kunyomi: "き", word: "木", reading: "き", wmeaning: "tree"}
+- {char: "金", meaning: "gold / money", onyomi: "キン, コン", kunyomi: "かね", word: "お金", reading: "おかね", wmeaning: "money"}
+- {char: "土", meaning: "earth / soil", onyomi: "ド, ト", kunyomi: "つち", word: "土曜日", reading: "どようび", wmeaning: "Saturday"}
+- {char: "人", meaning: "person", onyomi: "ジン, ニン", kunyomi: "ひと", word: "日本人", reading: "にほんじん", wmeaning: "Japanese person"}
+- {char: "大", meaning: "big", onyomi: "ダイ, タイ", kunyomi: "おお(きい)", word: "大きい", reading: "おおきい", wmeaning: "big"}
+- {char: "小", meaning: "small", onyomi: "ショウ", kunyomi: "ちい(さい), こ, お", word: "小さい", reading: "ちいさい", wmeaning: "small"}
+- {char: "山", meaning: "mountain", onyomi: "サン", kunyomi: "やま", word: "山", reading: "やま", wmeaning: "mountain"}
+- {char: "川", meaning: "river", onyomi: "セン", kunyomi: "かわ", word: "川", reading: "かわ", wmeaning: "river"}
+- {char: "田", meaning: "rice field", onyomi: "デン", kunyomi: "た", word: "田中", reading: "たなか", wmeaning: "Tanaka (surname)"}
+- {char: "上", meaning: "up / above", onyomi: "ジョウ", kunyomi: "うえ, あ(がる), のぼ(る)", word: "上", reading: "うえ", wmeaning: "above"}
+- {char: "下", meaning: "down / below", onyomi: "カ, ゲ", kunyomi: "した, さ(がる), くだ(さい)", word: "下", reading: "した", wmeaning: "below"}
+- {char: "中", meaning: "middle / inside", onyomi: "チュウ", kunyomi: "なか", word: "中", reading: "なか", wmeaning: "inside"}
+- {char: "本", meaning: "book / origin", onyomi: "ホン", kunyomi: "もと", word: "本", reading: "ほん", wmeaning: "book"}
+- {char: "学", meaning: "study", onyomi: "ガク", kunyomi: "まな(ぶ)", word: "学生", reading: "がくせい", wmeaning: "student"}
+- {char: "生", meaning: "life / birth", onyomi: "セイ, ショウ", kunyomi: "い(きる), う(まれる), なま", word: "先生", reading: "せんせい", wmeaning: "teacher"}
+- {char: "先", meaning: "previous / ahead", onyomi: "セン", kunyomi: "さき", word: "先月", reading: "せんげつ", wmeaning: "last month"}
