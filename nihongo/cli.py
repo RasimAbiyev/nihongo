@@ -12,8 +12,8 @@ console = Console()
 ROADMAP = [
     ("Kana (hiragana, katakana, dakuten, combos)", True),
     ("Kanji: 20 curated + KANJIDIC2 import (grade 1-2)", True),
-    ("Grammar basics (4 lessons)", True),
-    ("Vocabulary from kanji examples", True),
+    ("Grammar basics (12 lessons: desu to tai-form)", True),
+    ("Vocabulary: ~3000 frequent words (JMdict)", True),
     ("Kanji N5 complete, then N4, N3, N2, N1", False),
     ("Grammar N5 complete, N4-N1", False),
     ("Stroke order (KanjiVG data)", False),
