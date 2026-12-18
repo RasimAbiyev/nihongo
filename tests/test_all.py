@@ -118,6 +118,8 @@ def test_jmdict_parse():
     assert [r["word"] for r in rows] == ["テレビ", "よろしく", "学校"]
     assert rows[2]["reading"] == "がっこう" and rows[2]["meaning"] == "school"
     assert rows[1]["meaning"] == "well; kindly"
+    flags = {r["word"]: r["ichi"] for r in rows}
+    assert flags == {"テレビ": False, "よろしく": False, "学校": True}
 
 
 def test_katakana_romanize():

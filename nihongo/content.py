@@ -31,8 +31,8 @@ def _known_script(word, known):
 
 
 def vocab():
-    """All words. Words made only of kana or taught kanji come first, then by
-    JMdict frequency band, then in a fixed pseudo-random order (not alphabetical)."""
+    """All words. Words made only of kana or taught kanji come first, then
+    Ichimango-listed (ichi1) words, then by JMdict frequency band, then in a fixed pseudo-random order (not alphabetical)."""
     by_word = {}
     extra_path = DATA / "vocab_extra.yaml"
     if extra_path.exists():
@@ -41,11 +41,12 @@ def vocab():
     for k in curated_kanji():
         band = by_word.get(k["word"], {}).get("band", 3)
         by_word[k["word"]] = {"word": k["word"], "reading": k["reading"],
-                              "meaning": k["wmeaning"], "band": band}
+                              "meaning": k["wmeaning"], "band": band, "ichi": True}
     known = {k["char"] for k in kanji()}
 
     def key(v):
-        return (0 if _known_script(v["word"], known) else 1, v.get("band", 3),
+        return (0 if _known_script(v["word"], known) else 1,
+                0 if v.get("ichi", True) else 1, v.get("band", 3),
                 zlib.crc32(v["word"].encode("utf-8")))
 
     return sorted(by_word.values(), key=key)

@@ -51,6 +51,7 @@ def _entry(el, bands):
             for k in el.findall("k_ele")]
     rebs = [(r.findtext("reb"), _band([p.text for p in r.findall("re_pri")]),
              [x.text for x in r.findall("re_restr")]) for r in el.findall("r_ele")]
+    ichi = any(p.text == "ichi1" for p in el.iter() if p.tag in ("ke_pri", "re_pri"))
     all_bands = [b for _, b in kebs if b] + [b for _, b, _ in rebs if b]
     if not all_bands or min(all_bands) > bands:
         return None
@@ -72,7 +73,8 @@ def _entry(el, bands):
         word = reading
     seq = int(el.findtext("ent_seq") or 0)
     return (min(all_bands), seq,
-            {"word": word, "reading": reading, "meaning": meaning, "band": min(all_bands)})
+            {"word": word, "reading": reading, "meaning": meaning, "band": min(all_bands),
+             "ichi": ichi})
 
 
 def main(argv=None):
