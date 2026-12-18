@@ -12,7 +12,7 @@ console = Console()
 ROADMAP = [
     ("Kana (hiragana, katakana, dakuten, combos)", True),
     ("Kanji: 20 curated + KANJIDIC2 import (grade 1-2)", True),
-    ("Grammar basics (12 lessons: desu to tai-form)", True),
+    ("Grammar basics ({lessons} lessons, see: nihongo lessons)", True),
     ("Vocabulary: ~3000 frequent words (JMdict)", True),
     ("Kanji N5 complete, then N4, N3, N2, N1", False),
     ("Grammar N5 complete, N4-N1", False),
@@ -131,6 +131,7 @@ def cmd_lesson(a):
 
 def cmd_roadmap(a):
     for name, ready in ROADMAP:
+        name = name.replace("{lessons}", str(len(content.lesson_ids())))
         console.print(f"{'[green]ready  [/green]' if ready else '[yellow]planned[/yellow]'}  {name}")
 
 
