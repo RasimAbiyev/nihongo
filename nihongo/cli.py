@@ -82,8 +82,9 @@ def cmd_drill(a):
     elif d == "kanji":
         for k in content.kanji():
             ms = [m.strip().lower() for m in k["meaning"].split("/")]
-            items[k["char"]] = (f"[bold]{k['char']}[/bold] meaning?",
-                                lambda x, ms=ms: x in ms, k["meaning"])
+            hint = f"{k['meaning']}   (on: {k['onyomi'] or '-'} | kun: {k['kunyomi'] or '-'})"
+            items[k["char"]] = (f"[bold]{k['char']}[/bold] English meaning?",
+                                lambda x, ms=ms: x in ms, hint)
     elif d == "vocab":
         for v in content.vocab():
             ok = {v["reading"], kana.romanize(v["reading"]) or v["reading"]}
