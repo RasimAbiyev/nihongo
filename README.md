@@ -18,7 +18,7 @@ nihongo drill kanji
 - `nihongo progress`
 
 ## Status
-Early version: all kana, 260 kanji, ~3000 frequent words, grammar lessons (see `nihongo lessons`). Much more is needed (see `nihongo roadmap`).
+Early version: all kana, 240 kanji, ~3000 frequent words, grammar lessons (see `nihongo lessons`). Much more is needed (see `nihongo roadmap`).
 
 ## Import more kanji
 `python -m nihongo.kanjidic --max-grade 2` downloads KANJIDIC2 and writes `nihongo/data/kanji_extra.yaml` (school grades 1-2 = 240 kanji; use 6 for 1026). See `nihongo/data/NOTICE.md` for the license.
