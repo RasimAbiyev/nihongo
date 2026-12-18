@@ -1,3 +1,4 @@
+import zlib
 from pathlib import Path
 
 import yaml
@@ -20,20 +21,34 @@ def kanji():
     return out
 
 
+def _is_kana(ch):
+    return "\u3040" <= ch <= "\u30ff" or ch == "\u3005"  # kana, long mark, 々
+
+
+def _known_script(word, known):
+    """True if every character is kana or a kanji we teach."""
+    return all(_is_kana(c) or c in known for c in word)
+
+
 def vocab():
-    """Curated words (from kanji examples) plus generated JMdict extras."""
-    seen, out = set(), []
-    for k in curated_kanji():
-        if k["word"] not in seen:
-            seen.add(k["word"])
-            out.append({"word": k["word"], "reading": k["reading"], "meaning": k["wmeaning"]})
+    """All words. Words made only of kana or taught kanji come first, then by
+    JMdict frequency band, then in a fixed pseudo-random order (not alphabetical)."""
+    by_word = {}
     extra_path = DATA / "vocab_extra.yaml"
     if extra_path.exists():
         for v in yaml.safe_load(extra_path.read_text(encoding="utf-8")) or []:
-            if v["word"] not in seen:
-                seen.add(v["word"])
-                out.append(v)
-    return out
+            by_word.setdefault(v["word"], dict(v))
+    for k in curated_kanji():
+        band = by_word.get(k["word"], {}).get("band", 3)
+        by_word[k["word"]] = {"word": k["word"], "reading": k["reading"],
+                              "meaning": k["wmeaning"], "band": band}
+    known = {k["char"] for k in kanji()}
+
+    def key(v):
+        return (0 if _known_script(v["word"], known) else 1, v.get("band", 3),
+                zlib.crc32(v["word"].encode("utf-8")))
+
+    return sorted(by_word.values(), key=key)
 
 
 def lesson_ids():

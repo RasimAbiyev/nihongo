@@ -130,3 +130,19 @@ def test_lessons_have_titles():
     assert len(ids) == len(set(ids))
     for i in ids:
         assert content.lesson_text(i).startswith("# "), i
+
+
+def test_known_script():
+    known = {"日", "本"}
+    assert content._known_script("日本", known)
+    assert content._known_script("テレビ", known)
+    assert content._known_script("たべる", known)
+    assert not content._known_script("委員", known)
+
+
+def test_vocab_known_words_first():
+    known = {k["char"] for k in content.kanji()}
+    v = content.vocab()
+    flags = [content._known_script(w["word"], known) for w in v]
+    assert flags == sorted(flags, reverse=True)
+    assert len({w["word"] for w in v}) == len(v)
