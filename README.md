@@ -1,14 +1,37 @@
 # nihongo
 
-Free, offline Japanese course in your terminal. For everyone, no paywall.
+Free, offline Japanese course in your terminal. No account, no paywall, no ads.
+Made for learners who cannot afford paid courses.
+
+- Hiragana and katakana drills (104 characters each)
+- 240 kanji (school grades 1-2) with meanings and readings
+- ~3000 frequent words with spaced repetition
+- 15 grammar lessons: です, particles, verbs, adjectives, numbers, time, て-form and more
+
+## Quick start
+
+Needs Python 3.9+ and git.
 
 ```
-pip install -e .
-nihongo roadmap
+pip install git+https://github.com/RasimAbiyev/nihongo.git
 nihongo lessons
+nihongo lesson 01-writing-system
 nihongo drill hiragana
-nihongo drill kanji
 ```
+
+Example session:
+
+```
+$ nihongo drill hiragana -n 3
+Type :q to quit, :skip to skip.
+
+か romaji?  > ka
+correct
+き romaji?  > k
+wrong  answer: ki
+```
+
+Windows: if Japanese text looks broken, use Windows Terminal or run `chcp 65001` first.
 
 ## Commands
 - `nihongo kana hiragana|katakana [--group basic|dakuten|combo]` show tables
