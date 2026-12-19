@@ -9,7 +9,7 @@ from functools import lru_cache
 
 from nihongo import content, kana
 
-PAIR = re.compile(r"([぀-ヿー、。？！\s]*[぀-ヿ][぀-ヿー、。？！\s]*)\**\s*\(([A-Za-z][A-Za-z\s\-'.,?!]*)\)")
+PAIR = re.compile(r"([぀-ヿー、。？！ \t*]*[぀-ヿ][぀-ヿー、。？！ \t*]*)\(([A-Za-z][A-Za-z\s\-'.,?!]*)\)")
 PARTICLE_ALT = {"は": "わ", "を": "お", "へ": "え"}
 # English glosses that happen to parse as romaji (to+be, se+e, fu+n ...). Add more if needed.
 ENGLISH = {"to be", "i", "see", "go", "do", "fun", "no"}

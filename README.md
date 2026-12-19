@@ -6,7 +6,7 @@ Made for learners who cannot afford paid courses.
 - Hiragana and katakana drills (104 characters each)
 - 240 kanji (school grades 1-2) with meanings and readings
 - ~3000 frequent words with spaced repetition
-- 15 grammar lessons: です, particles, verbs, adjectives, numbers, time, て-form and more
+- Grammar lessons: です, particles, verbs, adjectives, numbers, time, て-form, comparisons and more (`nihongo lessons`)
 
 ## Quick start
 

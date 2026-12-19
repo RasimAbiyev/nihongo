@@ -4,14 +4,14 @@
 - {verb: "みる", group: ru, meaning: "see, watch"}
 - {verb: "ねる", group: ru, meaning: "sleep"}
 - {verb: "おきる", group: ru, meaning: "get up"}
-- {verb: "あける", group: ru, meaning: "open (something)"}
-- {verb: "しめる", group: ru, meaning: "close (something)"}
+- {verb: "あける", group: ru, meaning: "open"}
+- {verb: "しめる", group: ru, meaning: "close"}
 - {verb: "でる", group: ru, meaning: "go out, leave"}
-- {verb: "いる", group: ru, meaning: "be (animate)"}
+- {verb: "いる", group: ru, meaning: "be, for people and animals"}
 - {verb: "おしえる", group: ru, meaning: "teach, tell"}
 - {verb: "わすれる", group: ru, meaning: "forget"}
 - {verb: "おぼえる", group: ru, meaning: "memorize"}
-- {verb: "あびる", group: ru, meaning: "take (a shower)"}
+- {verb: "あびる", group: ru, meaning: "take a shower"}
 - {verb: "かんがえる", group: ru, meaning: "think"}
 - {verb: "のむ", group: u, meaning: "drink"}
 - {verb: "かく", group: u, meaning: "write"}
@@ -32,14 +32,14 @@
 - {verb: "やすむ", group: u, meaning: "rest"}
 - {verb: "ならう", group: u, meaning: "learn"}
 - {verb: "いう", group: u, meaning: "say"}
-- {verb: "すむ", group: u, meaning: "live (reside)"}
+- {verb: "すむ", group: u, meaning: "live, reside"}
 - {verb: "もつ", group: u, meaning: "hold, have"}
 - {verb: "はたらく", group: u, meaning: "work"}
 - {verb: "あるく", group: u, meaning: "walk"}
 - {verb: "いそぐ", group: u, meaning: "hurry"}
 - {verb: "よぶ", group: u, meaning: "call"}
 - {verb: "かす", group: u, meaning: "lend"}
-- {verb: "ある", group: u, meaning: "exist (inanimate)"}
+- {verb: "ある", group: u, meaning: "exist, for things"}
 - {verb: "はしる", group: u, meaning: "run", exception: true}
 - {verb: "かえる", group: u, meaning: "return home", exception: true}
 - {verb: "はいる", group: u, meaning: "enter", exception: true}
