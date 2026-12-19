@@ -52,6 +52,10 @@ def vocab():
     return sorted(by_word.values(), key=key)
 
 
+def verbs():
+    return yaml.safe_load((DATA / "verbs.yaml").read_text(encoding="utf-8"))
+
+
 def lesson_ids():
     return sorted(p.stem for p in (DATA / "lessons").glob("*.md"))
 

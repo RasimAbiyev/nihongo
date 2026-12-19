@@ -1,0 +1,49 @@
+# verb (dictionary form in kana), group (ru / u / irregular), meaning
+# Look-alike u-verbs (end in いる/える but are u-verbs) are marked exception: true
+- {verb: "たべる", group: ru, meaning: "eat"}
+- {verb: "みる", group: ru, meaning: "see, watch"}
+- {verb: "ねる", group: ru, meaning: "sleep"}
+- {verb: "おきる", group: ru, meaning: "get up"}
+- {verb: "あける", group: ru, meaning: "open (something)"}
+- {verb: "しめる", group: ru, meaning: "close (something)"}
+- {verb: "でる", group: ru, meaning: "go out, leave"}
+- {verb: "いる", group: ru, meaning: "be (animate)"}
+- {verb: "おしえる", group: ru, meaning: "teach, tell"}
+- {verb: "わすれる", group: ru, meaning: "forget"}
+- {verb: "おぼえる", group: ru, meaning: "memorize"}
+- {verb: "あびる", group: ru, meaning: "take (a shower)"}
+- {verb: "かんがえる", group: ru, meaning: "think"}
+- {verb: "のむ", group: u, meaning: "drink"}
+- {verb: "かく", group: u, meaning: "write"}
+- {verb: "いく", group: u, meaning: "go"}
+- {verb: "あう", group: u, meaning: "meet"}
+- {verb: "かう", group: u, meaning: "buy"}
+- {verb: "まつ", group: u, meaning: "wait"}
+- {verb: "とる", group: u, meaning: "take"}
+- {verb: "はなす", group: u, meaning: "speak"}
+- {verb: "あそぶ", group: u, meaning: "play"}
+- {verb: "しぬ", group: u, meaning: "die"}
+- {verb: "およぐ", group: u, meaning: "swim"}
+- {verb: "よむ", group: u, meaning: "read"}
+- {verb: "きく", group: u, meaning: "listen, ask"}
+- {verb: "つくる", group: u, meaning: "make"}
+- {verb: "わかる", group: u, meaning: "understand"}
+- {verb: "のる", group: u, meaning: "ride"}
+- {verb: "やすむ", group: u, meaning: "rest"}
+- {verb: "ならう", group: u, meaning: "learn"}
+- {verb: "いう", group: u, meaning: "say"}
+- {verb: "すむ", group: u, meaning: "live (reside)"}
+- {verb: "もつ", group: u, meaning: "hold, have"}
+- {verb: "はたらく", group: u, meaning: "work"}
+- {verb: "あるく", group: u, meaning: "walk"}
+- {verb: "いそぐ", group: u, meaning: "hurry"}
+- {verb: "よぶ", group: u, meaning: "call"}
+- {verb: "かす", group: u, meaning: "lend"}
+- {verb: "ある", group: u, meaning: "exist (inanimate)"}
+- {verb: "はしる", group: u, meaning: "run", exception: true}
+- {verb: "かえる", group: u, meaning: "return home", exception: true}
+- {verb: "はいる", group: u, meaning: "enter", exception: true}
+- {verb: "しる", group: u, meaning: "get to know", exception: true}
+- {verb: "する", group: irregular, meaning: "do"}
+- {verb: "くる", group: irregular, meaning: "come"}
+- {verb: "べんきょうする", group: irregular, meaning: "study"}

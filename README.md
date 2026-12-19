@@ -36,6 +36,7 @@ Windows: if Japanese text looks broken, use Windows Terminal or run `chcp 65001`
 ## Commands
 - `nihongo kana hiragana|katakana [--group basic|dakuten|combo]` show tables
 - `nihongo drill hiragana|katakana|kanji|vocab [-n 10] [--group ...]` spaced-repetition practice (progress in `~/.nihongo/`)
+- `nihongo drill verbs --form te|nai|ta|masu` conjugation practice (you type the form of a dictionary-form verb)
 - `nihongo kanji [字]` list kanji or show one
 - `nihongo lessons` / `nihongo lesson 01-writing-system` read lessons
 - `nihongo progress`

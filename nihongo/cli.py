@@ -5,7 +5,7 @@ from rich.console import Console
 from rich.markdown import Markdown
 from rich.table import Table
 
-from . import content, kana, srs
+from . import conjugate, content, kana, srs
 
 console = Console()
 
@@ -90,6 +90,14 @@ def cmd_drill(a):
             ok = {v["reading"], kana.romanize(v["reading"]) or v["reading"]}
             items[v["word"]] = (f"[bold]{v['word']}[/bold] reading (kana or romaji)?",
                                 lambda x, ok=ok: x in ok, f"{v['reading']} ({v['meaning']})")
+    elif d == "verbs":
+        d = f"verbs-{a.form}"
+        for v in content.verbs():
+            ans = conjugate.conjugate(v["verb"], v["group"], a.form)
+            ok = {ans, kana.romanize(ans) or ans}
+            items[v["verb"]] = (
+                f"[bold]{v['verb']}[/bold] ({v['meaning']}) -> {conjugate.LABELS[a.form]}?",
+                lambda x, ok=ok: x.replace(" ", "") in ok, ans)
     run_drill(d, items, a.n)
 
 
@@ -142,6 +150,8 @@ def cmd_progress(a):
         "hiragana": len(kana.deck("hiragana")), "katakana": len(kana.deck("katakana")),
         "kanji": len(content.kanji()), "vocab": len(content.vocab()),
     }
+    for f in conjugate.FORMS:
+        decks[f"verbs-{f}"] = len(content.verbs())
     t = Table(title="Progress")
     for h in ("deck", "seen", "due", "mastered", "total"):
         t.add_column(h)
@@ -161,7 +171,9 @@ def build_parser():
     s.set_defaults(fn=cmd_kana)
 
     s = sub.add_parser("drill", help="spaced-repetition practice")
-    s.add_argument("deck", choices=["hiragana", "katakana", "kanji", "vocab"])
+    s.add_argument("deck", choices=["hiragana", "katakana", "kanji", "vocab", "verbs"])
+    s.add_argument("--form", default="te", choices=list(conjugate.FORMS),
+                   help="for the verbs deck: masu, nai, te or ta")
     s.add_argument("-n", type=int, default=10)
     s.add_argument("--group", default="basic", choices=["all", *kana.GROUPS])
     s.set_defaults(fn=cmd_drill)
