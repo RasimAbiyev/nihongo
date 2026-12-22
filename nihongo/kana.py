@@ -32,6 +32,14 @@ COMBO = [
     for small, vowel in zip("ゃゅょ", "auo")
 ]
 
+# Loanword kana, in hiragana form so the deck and romanizer share one table.
+_KATAKANA_EXTRA = [
+    ("しぇ", "she"), ("じぇ", "je"), ("ちぇ", "che"),
+    ("てぃ", "ti"), ("でぃ", "di"),
+    ("ふぁ", "fa"), ("ふぃ", "fi"), ("ふぇ", "fe"), ("ふぉ", "fo"),
+    ("ゔぁ", "va"), ("ゔぃ", "vi"), ("ゔ", "vu"), ("ゔぇ", "ve"), ("ゔぉ", "vo"),
+]
+
 # Alternative accepted spellings (Kunrei / Nihon-shiki style typing)
 ALT = {
     "shi": ["si"], "chi": ["ti"], "tsu": ["tu"], "fu": ["hu"], "ji": ["zi"],
@@ -63,14 +71,17 @@ def deck(script="hiragana", group="all"):
     names = list(GROUPS) if group == "all" else [group]
     items = []
     for name in names:
-        for hira, rom in GROUPS[name]:
+        entries = GROUPS[name]
+        if script == "katakana" and name == "combo":
+            entries = entries + _KATAKANA_EXTRA
+        for hira, rom in entries:
             ch = to_katakana(hira) if script == "katakana" else hira
             accepted = {rom, *ALT.get(rom, []), *CHAR_ALT.get(hira, [])}
             items.append((ch, accepted))
     return items
 
 
-_MAP = {h: r for h, r in BASIC + DAKUTEN + COMBO}
+_MAP = {h: r for h, r in BASIC + DAKUTEN + COMBO + _KATAKANA_EXTRA}
 _SMALL = {"ゃ", "ゅ", "ょ"}
 
 
