@@ -1,5 +1,7 @@
 import os
 
+import pytest
+
 from nihongo import content, kana, srs
 
 
@@ -125,6 +127,39 @@ def test_jmdict_parse():
 def test_katakana_romanize():
     assert kana.romanize("ビール") == "biiru"
     assert kana.romanize("テレビ") == "terebi"
+
+
+@pytest.mark.parametrize(("reading", "expected"), [
+    ("ファ", "fa"),
+    ("フィ", "fi"),
+    ("フェ", "fe"),
+    ("フォ", "fo"),
+    ("ティ", "ti"),
+    ("ヴ", "vu"),
+    ("ヴァ", "va"),
+    ("ヴィ", "vi"),
+    ("ヴェ", "ve"),
+    ("ヴォ", "vo"),
+    ("シェ", "she"),
+    ("ジェ", "je"),
+    ("チェ", "che"),
+    ("ディ", "di"),
+    ("パーティー", "paatii"),
+    ("ファイル", "fairu"),
+    ("バッファ", "baffa"),
+])
+def test_extended_katakana_romanize(reading, expected):
+    assert kana.romanize(reading) == expected
+
+
+def test_extended_katakana_deck():
+    cards = dict(kana.deck("katakana", "combo"))
+    all_cards = dict(kana.deck("katakana"))
+    for symbol, answer in [("ファ", "fa"), ("ティ", "ti"), ("ヴ", "vu"),
+                           ("シェ", "she"), ("ジェ", "je")]:
+        assert cards[symbol] == {answer}
+        assert all_cards[symbol] == {answer}
+    assert len(kana.deck("hiragana")) == 104
 
 
 def test_lessons_have_titles():

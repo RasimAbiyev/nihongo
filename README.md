@@ -3,7 +3,7 @@
 Free, offline Japanese course in your terminal. No account, no paywall, no ads.
 Made for learners who cannot afford paid courses.
 
-- Hiragana and katakana drills (104 characters each)
+- Hiragana and katakana drills (104 cards per script, plus katakana loanword forms)
 - 240 kanji (school grades 1-2) with meanings and readings
 - ~3000 frequent words with spaced repetition
 - Grammar lessons: です, particles, verbs, adjectives, numbers, time, て-form, comparisons and more (`nihongo lessons`)
